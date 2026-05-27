@@ -1,0 +1,1491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260527120341Y47FCH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260527120341HMRIN8</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Producto final</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Desarrollo del producto final</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María del Carmen Lozano Segura</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El presente trabajo es un proyecto dirigido a alumnado de 3º ESO, para la materia de Lengua Castellana y Literatura y con una temporalización aproximada de 5 sesiones.
+En este caso vamos a trabajar la parte lingüística de la materia, donde se van a explicar e identificar las diferentes categorías gramaticales, imprescindibles para poder analizar oraciones morfológica y sintácticamente que se verán posteriormente (así como en 4º ESO y en Bachillerato). Podemos definir las categorías gramaticales como el nombre en el que se agrupan todas las palabras de una lengua, distribuidas en 8 clases distintas que se verán a lo largo del desarrollo del proyecto.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779875430898</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpnvvjnp-v9pkviril</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Producto final - Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Producto final - Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Producto final - Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Producto final - Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjnp-v9pkviril</odePageId>
+      <odeBlockId>block-movglf7y-kwry0eh57</odeBlockId>
+      <blockName>PRESENTACIÓN Y DESCRIPCIÓN DE MI PROYECTO</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjnp-v9pkviril</odePageId>
+          <odeBlockId>block-movglf7y-kwry0eh57</odeBlockId>
+          <odeIdeviceId>idevice-movglf7y-74krxjm00</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El presente proyecto de eXeLearning, dirigido a alumnado de 3º ESO, para la materia de Lengua Castellana y Literatura, tendrá una temporalización aproximada de 5 sesiones.</p>
+<p>Vamos a trabajar la parte lingüística de la materia, donde se van a explicar e identificar las diferentes <a href="https://es.wikipedia.org/wiki/Categor%C3%ADa_gramatical" title="Categorías | Categorías gramaticales" class="exe-tooltip plain-tt titled-tt"><strong>categorías gramaticales</strong></a>, imprescindibles para poder analizar oraciones morfológica y sintácticamente. Podemos definir las categorías gramaticales como el <strong><span style="color: #3366ff;">nombre bajo el que se agrupan todas las palabras de una lengua</span></strong>, distribuidas en 8<em> clases distintas</em>:</p>
+<ol>
+<li>El sustantivo o nombre.</li>
+<li>El pronombre y el determinante.</li>
+<li>El adjetivo.</li>
+<li>El verbo.</li>
+<li>El adverbio.</li>
+<li>La preposición.</li>
+<li>La conjunción.</li>
+</ol>
+<figure class="exe-figure exe-image position-center license-CC0" style="width: 800px; text-align: center;">
+<div class="figcaption header"><strong>Categorías gramaticales</strong></div>
+<img src="{{context_path}}/content/resources/grammar-389907_1280.jpg" alt="Gramática" title="Gramática" width="800" height="530" />
+<figcaption class="figcaption"><span style="font-size: 10pt;"><a href="https://pixabay.com/es/photos/gram%c3%a1tica-lupa-libro-diccionario-389907/" target="_blank" class="author" rel="noopener">Pixabay/PDPics</a>. <span class="title"><em>Imagen en Pixabay</em></span></span> <span class="license" style="font-size: 8pt;"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.es" rel="license nofollow noopener" target="_blank" title="Creative Commons (CC0)">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-movglf7y-74krxjm00","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El presente proyecto de eXeLearning, dirigido a alumnado de 3º ESO, para la materia de Lengua Castellana y Literatura, tendrá una temporalización aproximada de 5 sesiones.</p>\n<p>Vamos a trabajar la parte lingüística de la materia, donde se van a explicar e identificar las diferentes <a href=\"https://es.wikipedia.org/wiki/Categor%C3%ADa_gramatical\" title=\"Categorías | Categorías gramaticales\" class=\"exe-tooltip plain-tt titled-tt\"><strong>categorías gramaticales</strong></a>, imprescindibles para poder analizar oraciones morfológica y sintácticamente. Podemos definir las categorías gramaticales como el <strong><span style=\"color: #3366ff;\">nombre bajo el que se agrupan todas las palabras de una lengua</span></strong>, distribuidas en 8<em> clases distintas</em>:</p>\n<ol>\n<li>El sustantivo o nombre.</li>\n<li>El pronombre y el determinante.</li>\n<li>El adjetivo.</li>\n<li>El verbo.</li>\n<li>El adverbio.</li>\n<li>La preposición.</li>\n<li>La conjunción.</li>\n</ol>\n<figure class=\"exe-figure exe-image position-center license-CC0\" style=\"width: 800px; text-align: center;\">\n<div class=\"figcaption header\"><strong>Categorías gramaticales</strong></div>\n<img src=\"{{context_path}}/content/resources/grammar-389907_1280.jpg\" alt=\"Gramática\" title=\"Gramática\" width=\"800\" height=\"530\" />\n<figcaption class=\"figcaption\"><span style=\"font-size: 10pt;\"><a href=\"https://pixabay.com/es/photos/gram%c3%a1tica-lupa-libro-diccionario-389907/\" target=\"_blank\" class=\"author\" rel=\"noopener\">Pixabay/PDPics</a>. <span class=\"title\"><em>Imagen en Pixabay</em></span></span> <span class=\"license\" style=\"font-size: 8pt;\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.es\" rel=\"license nofollow noopener\" target=\"_blank\" title=\"Creative Commons (CC0)\">CC0</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjny-6kxf3r33v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Datos personales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjny-6kxf3r33v</odePageId>
+      <odeBlockId>block-movglf80-0zzr1pnnx</odeBlockId>
+      <blockName>Protección de datos personales y garantías de derechos digitales</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjny-6kxf3r33v</odePageId>
+          <odeBlockId>block-movglf80-0zzr1pnnx</odeBlockId>
+          <odeIdeviceId>idevice-movglf80-lrooyvxrc</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Infografía</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>En el siguiente enlace encontrarás una infografía en Canva con indicaciones fundamentales sobre protección de datos personales y garantías de derechos digitales. Es muy importante que le prestes atención y tengas muy en cuenta esta información y las recomendaciones.</p>
+<p><a href="https://canva.link/uiq7lqxvhjscj6n">https://canva.link/uiq7lqxvhjscj6n</a></p>
+</div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjo0-bovr0nb6q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Producto final del alumnado</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Producto final del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Producto final del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Producto final del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjo0-bovr0nb6q</odePageId>
+      <odeBlockId>block-movglf80-msr5gh1p6</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjo0-bovr0nb6q</odePageId>
+          <odeBlockId>block-movglf80-msr5gh1p6</odeBlockId>
+          <odeIdeviceId>idevice-movglf80-l86kxuo15</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Descripción del producto final que elaborará el alumnado</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>El producto final que se tendrá que elaborar consistirá en la creación de un “Diccionario visual interactivo” por grupos, donde cada equipo se encargará de una o dos categorías gramaticales (sustantivos, verbos, determinantes, etc.). El objetivo es que solo se repita la teoría, sino que se "traduzca" a un lenguaje visual y práctico.</p>
+<p>Para ello se tendrá que usar Canva, herramienta ya conocida y usada anteriormente en la que se puede combinar texto, iconos, fotos y elementos móviles para elaborar un contenido atractivo e interactivo.</p>
+<p><em></em><br></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjo6-4mazp3yby</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjo6-4mazp3yby</odePageId>
+      <odeBlockId>block-movglf80-qo9w8p963</odeBlockId>
+      <blockName>Herramientas de curación de contenidos</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjo6-4mazp3yby</odePageId>
+          <odeBlockId>block-movglf80-qo9w8p963</odeBlockId>
+          <odeIdeviceId>idevice-movglf80-blfc80q7n</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Curación de contenidos</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>En este apartado, dividido en dos secciones, se exponen las dos herramientas de curación de contenidos que se tratarán, tanto la diseñada para el/la docente, como la destinada al alumnado.</p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjo8-vij5kan0u</odePageId>
+  <odeParentPageId>page-mpnvvjo6-4mazp3yby</odeParentPageId>
+  <pageName>Docente</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjo8-vij5kan0u</odePageId>
+      <odeBlockId>block-movglf80-pw3hw8yq8</odeBlockId>
+      <blockName>Curación de contenidos - Docente</blockName>
+      <iconName>compass</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjo8-vij5kan0u</odePageId>
+          <odeBlockId>block-movglf80-pw3hw8yq8</odeBlockId>
+          <odeIdeviceId>idevice-movglf80-a94xatkzs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Enlace a la curación de contenidos del día a día en mi práctica docente, con el material, apps y webs que usamos para trabajar la materia:</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAydqtJwAA41_W3YOUg==">https://www.symbaloo.com/shared/AAAAAydqtJwAA41_W3YOUg==</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-movglf80-a94xatkzs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Enlace a la curación de contenidos del día a día en mi práctica docente, con el material, apps y webs que usamos para trabajar la materia:</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAydqtJwAA41_W3YOUg==\">https://www.symbaloo.com/shared/AAAAAydqtJwAA41_W3YOUg==</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjoa-qmo9q0mr8</odePageId>
+  <odeParentPageId>page-mpnvvjo6-4mazp3yby</odeParentPageId>
+  <pageName>Alumnado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjoa-qmo9q0mr8</odePageId>
+      <odeBlockId>block-1778254749158-m2gru31kc</odeBlockId>
+      <blockName>Curación de contenidos - Alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjoa-qmo9q0mr8</odePageId>
+          <odeBlockId>block-1778254749158-m2gru31kc</odeBlockId>
+          <odeIdeviceId>idevice-1778254749005-tzlidc9q9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Enlace a la curación de contenidos sobre los que trabajar a la hora de elaborar el producto final por parte del alumnado:</p>
+<p><a href="https://padlet.com/mlozseg020/categorias-gramaticales-190qlf1iuwhhm55o">https://padlet.com/mlozseg020/categorias-gramaticales-190qlf1iuwhhm55o</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778254749005-tzlidc9q9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Enlace a la curación de contenidos sobre los que trabajar a la hora de elaborar el producto final por parte del alumnado:</p>\n<p><a href=\"https://padlet.com/mlozseg020/categorias-gramaticales-190qlf1iuwhhm55o\">https://padlet.com/mlozseg020/categorias-gramaticales-190qlf1iuwhhm55o</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjod-gdsf069pc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Línea temporal</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjod-gdsf069pc</odePageId>
+      <odeBlockId>block-movglf80-cjpo252mr</odeBlockId>
+      <blockName>Mapa mental de actividades y tareas</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjod-gdsf069pc</odePageId>
+          <odeBlockId>block-movglf80-cjpo252mr</odeBlockId>
+          <odeIdeviceId>idevice-movglf80-22tzzn6wz</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Mapa mental</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><figure class="exe-figure exe-image position-center license-CC0" style="width: 1280px;"><img src="{{context_path}}/content/resources/scrabble-2378253_1280.jpg" alt="El verbo" title="El verbo" width="1280" height="853">
+<figcaption class="figcaption"><a href="https://pixabay.com/es/photos/escarbar-letras-palabras-2378253/" target="_blank" class="author" rel="noopener">Pixabay/Christopher Walkey</a>. <span class="title"><em>Imagen en Pixabay</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.es" rel="license nofollow noopener" target="_blank" title="Creative Commons (CC0)">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><br>En este apartado se presenta el enlace a Canva para que el alumnado pueda visualizar el mapa mental que presenta de forma organizada las actividades y tareas del proyecto:</p>
+<p><a href="https://canva.link/r923ny30d23c9u0">https://canva.link/r923ny30d23c9u0</a></p>
+</div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjof-5ydmwkmd5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjof-5ydmwkmd5</odePageId>
+      <odeBlockId>block-movglf81-dpem002rk</odeBlockId>
+      <blockName>Criterios</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjof-5ydmwkmd5</odePageId>
+          <odeBlockId>block-movglf81-dpem002rk</odeBlockId>
+          <odeIdeviceId>idevice-movglf81-pqwoklirs</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Tabla con criterios de evaluación</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><figure class="exe-figure exe-image position-center license-CC0" style="width: 300px;"><a href="{{context_path}}/content/resources/language-4647558_1280.png" rel="lightbox" title="Adverbio"><img src="{{context_path}}/content/resources/language-4647558_1280.png" alt="Gramática" title="Adverbio" width="300" height="179"></a>
+<figcaption class="figcaption"><a href="https://pixabay.com/es/illustrations/idioma-aprendiendo-4647558/" target="_blank" class="author" rel="noopener">Pixabay/Alison</a>. <span class="title"><em>Imagen en Pixabay</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.es" rel="license nofollow noopener" target="_blank" title="Creative Commons (CC0)">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>En esta ocasión mostramos una tabla en la que vienen reflejadas las tareas secuenciadas que tendrá que realizar el alumnado para realizar el proyecto, asociadas a unos determinadas criterios de evaluación (Lengua Castellana y Literatura 3º ESO).</p>
+<table border="1" style="width: 100.065%; background-color: #F8CAC6; border-color: #236fa1; border-style: double;">
+<tbody>
+<tr>
+<td style="width: 19.9534%;"><span style="text-decoration: underline;"><strong>TAREA</strong></span></td>
+<td style="width: 19.9534%;"><span style="text-decoration: underline;"><strong>CRITERIO</strong></span></td>
+<td style="width: 19.9534%;"><span style="text-decoration: underline;"><strong>AGRUPAMIENTO</strong></span></td>
+<td style="width: 19.9534%;"><span style="text-decoration: underline;"><strong>TIEMPO</strong></span></td>
+<td style="width: 19.9636%;"><span style="text-decoration: underline;"><strong>HERRAMIENTA</strong></span></td>
+</tr>
+<tr>
+<td style="width: 19.9534%;">Tarea 1: los alumnos, por parejas, deben buscar en un texto digital breve ejemplos de palabras que cumplan funciones específicas (ej. "algo que nombre un objeto", "algo que indique una acción"). Subirán sus hallazgos a Padlet.&nbsp;</td>
+<td style="width: 19.9534%;">9.1. Revisar los textos propios de manera progresivamente autónoma y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística con el metalenguaje específico, e identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.</td>
+<td style="width: 19.9534%;">3º ESO</td>
+<td style="width: 19.9534%;">20 min.</td>
+<td style="width: 19.9636%;">Padlet</td>
+</tr>
+<tr>
+<td style="width: 19.9534%;">Tarea 2: se les asigna al alumnado una lista de "palabras trampa", de clasificación algo más compleja. Deben usar el diccionario de la RAE para identificar a qué categoría/s pertenecen. Deberán capturar pantalla y anotar en su cuaderno por qué una misma palabra puede pertenecer a varias categorías.</td>
+<td style="width: 19.9534%;">6.1. Localizar, seleccionar y contrastar información de manera autónoma procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla, adoptando un punto de vista crítico respetando y comprendiendo los principios de propiedad intelectual.</td>
+<td style="width: 19.9534%;">3º ESO</td>
+<td style="width: 19.9534%;">30 min.</td>
+<td style="width: 19.9636%;">App DLE</td>
+</tr>
+<tr>
+<td style="width: 19.9534%;">Tarea 3: dividimos en grupos y a cada grupo le asignamos una de las 8 categorías. Deben crear una infografía en Canva que incluya: definición, tipos y un rasgo distintivo de esa categoría.</td>
+<td style="width: 19.9534%;">
+<p>3.2. Participar de manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales de carácter dialogado, con actitudes de escucha activa y estrategias de cooperación conversacional y cortesía lingüística.</p>
+<p>9.1. Revisar los textos propios de manera progresivamente autónoma y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística con el metalenguaje específico, e identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.</p>
+</td>
+<td style="width: 19.9534%;">3º ESO</td>
+<td style="width: 19.9534%;">40 min.</td>
+<td style="width: 19.9636%;">Canva</td>
+</tr>
+<tr>
+<td style="width: 19.9534%;">Tarea 4: ahora deben buscar un hilo de Twitter o un post de Instagram de una cuenta pública de interés cultural. Deben identificar errores comunes en categorías gramaticales y proponer la corrección. Recogerán todo ello en un Genially.</td>
+<td style="width: 19.9534%;">9.2. Explicar y argumentar la interrelación entre el propósito comunicativo y las elecciones lingüísticas del emisor, así como sus efectos en el receptor, utilizando de forma progresivamente autónoma el conocimiento explícito de la lengua y un metalenguaje específico.</td>
+<td style="width: 19.9534%;">3º ESO</td>
+<td style="width: 19.9534%;">30 min.</td>
+<td style="width: 19.9636%;">Genially</td>
+</tr>
+<tr>
+<td style="width: 19.9534%;">Tarea 5: los alumnos realizarán un Formulario de Google con el objetivo de identificar las 8 categorías gramaticales en un texto literario breve de un autor andaluz que se les proporcionará previamente.&nbsp;</td>
+<td style="width: 19.9534%;">9.1. Revisar los textos propios de manera progresivamente autónoma y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística con el metalenguaje específico, e identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.</td>
+<td style="width: 19.9534%;">3º ESO</td>
+<td style="width: 19.9534%;">45 min.</td>
+<td style="width: 19.9636%;">Formulario de Google</td>
+</tr>
+</tbody>
+</table></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjoi-5luqrpetf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjoi-5luqrpetf</odePageId>
+      <odeBlockId>block-movglf82-botbbgbqr</odeBlockId>
+      <blockName>Instrumentos</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjoi-5luqrpetf</odePageId>
+          <odeBlockId>block-movglf82-botbbgbqr</odeBlockId>
+          <odeIdeviceId>idevice-movglf82-e3mtrleh5</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Instrumentos de evaluación</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>En esta sección se muestran dos instrumentos de evaluación diferentes que se usarán para evaluar al alumnado. Todo ello se muestra en el enlace de Google Docs que aparece a continuación:</p>
+<p>Enlace a Google Docs: <a href="https://docs.google.com/document/d/1JddFbMf_lt9vF7nO5iKrlcPXYiVoElaMdYPdyRxGgvc/edit?usp=sharing" target="_blank" rel="noopener" title="">Instrumentos de evaluación</a><a href="https://docs.google.com/document/d/1deHTDtvG9uEnexo0jdmedHLqshAIDq56-dpOMOPwf7s/edit?usp=sharing" title="Instrumentos de evaluación" target="_blank" rel="noopener"></a></p>
+</div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjok-1qm0k6lgk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>8. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjok-1qm0k6lgk</odePageId>
+      <odeBlockId>block-movglf82-pcd5yjqry</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName>classroom</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjok-1qm0k6lgk</odePageId>
+          <odeBlockId>block-movglf82-pcd5yjqry</odeBlockId>
+          <odeIdeviceId>idevice-movglf82-1f6nh96he</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Documento de tareas y criterios</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><div class="exe-fx exe-accordion">
+<h2>Tareas</h2>
+<p>Tarea 1: los alumnos, por parejas, deben buscar en un texto digital breve ejemplos de palabras que cumplan funciones específicas (ej. "algo que nombre un objeto", "algo que indique una acción"). Subirán sus hallazgos a Padlet.</p>
+<p>Tarea 2: se les asigna al alumnado una lista de "palabras trampa", de clasificación algo más compleja. Deben usar el diccionario de la RAE para identificar a qué categoría/s pertenecen. Deberán capturar pantalla y anotar en su cuaderno por qué una misma palabra puede pertenecer a varias categorías.&nbsp;</p>
+<p>Tarea 3: dividimos en grupos y a cada grupo le asignamos una de las 8 categorías. Deben crear una infografía en Canva que incluya: definición, tipos y un rasgo distintivo de esa categoría.&nbsp;</p>
+<p>Tarea 4: ahora deben buscar un hilo de Twitter o un post de Instagram de una cuenta pública de interés cultural. Deben identificar errores comunes en categorías gramaticales y proponer la corrección. Recogerán todo ello en un Genially.</p>
+<p>Tarea 5: los alumnos realizarán un Formulario de Google con el objetivo de identificar las 8 categorías gramaticales en un texto literario breve de un autor andaluz que se les proporcionará previamente.&nbsp;</p>
+<h2>Criterios de evaluación</h2>
+<p>Tarea 1: 9.1. Revisar los textos propios de manera progresivamente autónoma y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística con el metalenguaje específico, e identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.</p>
+<p>Tarea 2: 6.1. Localizar, seleccionar y contrastar información de manera autónoma procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla, adoptando un punto de vista crítico respetando y comprendiendo los principios de propiedad intelectual.</p>
+<p>Tarea 3: 3.2. Participar de&nbsp;manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales de carácter dialogado, con actitudes de escucha activa y estrategias de cooperación conversacional y cortesía lingüística.</p>
+<p><br>9.1. Revisar los textos propios de manera progresivamente autónoma y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística con el metalenguaje específico e identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.</p>
+<p>Tarea 4: 9.2. Explicar y argumentar la interrelación entre el propósito comunicativo y las elecciones lingüísticas del emisor, así como sus efectos en el receptor, utilizando de forma progresivamente autónoma el conocimiento explícito de la lengua y un metalenguaje específico.</p>
+<p>Tarea 5: 9.1. Revisar los textos propios de manera progresivamente autónoma y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística con el metalenguaje específico, e identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.</p>
+</div>
+<p><br><br></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+      <odeBlockId>block-movglf82-6bb2q8391</odeBlockId>
+      <blockName>Autoría</blockName>
+      <iconName>write</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+          <odeBlockId>block-movglf82-6bb2q8391</odeBlockId>
+          <odeIdeviceId>idevice-movglf82-7v8v8yaa0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: María del Carmen Lozano Segura</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-movglf82-7v8v8yaa0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: María del Carmen Lozano Segura</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+      <odeBlockId>block-1778256963638-l6yetqr3x</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+          <odeBlockId>block-1778256963638-l6yetqr3x</odeBlockId>
+          <odeIdeviceId>idevice-1778256963636-hgo5z4mm4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El presente trabajo es un proyecto dirigido a alumnado de 3º ESO, para la materia de Lengua Castellana y Literatura y con una temporalización aproximada de 5 sesiones.<br />En este caso vamos a trabajar la parte lingüística de la materia, donde se van a explicar e identificar las diferentes categorías gramaticales, imprescindibles para poder analizar oraciones morfológica y sintácticamente que se verán posteriormente (así como en 4º ESO y en Bachillerato). Podemos definir las categorías gramaticales como el nombre en el que se agrupan todas las palabras de una lengua, distribuidas en 8 clases distintas que se verán a lo largo del desarrollo del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778256963636-hgo5z4mm4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El presente trabajo es un proyecto dirigido a alumnado de 3º ESO, para la materia de Lengua Castellana y Literatura y con una temporalización aproximada de 5 sesiones.<br />En este caso vamos a trabajar la parte lingüística de la materia, donde se van a explicar e identificar las diferentes categorías gramaticales, imprescindibles para poder analizar oraciones morfológica y sintácticamente que se verán posteriormente (así como en 4º ESO y en Bachillerato). Podemos definir las categorías gramaticales como el nombre en el que se agrupan todas las palabras de una lengua, distribuidas en 8 clases distintas que se verán a lo largo del desarrollo del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+      <odeBlockId>block-movglf83-e9p7t2dtv</odeBlockId>
+      <blockName>Licencia</blockName>
+      <iconName>free_license</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+          <odeBlockId>block-movglf83-e9p7t2dtv</odeBlockId>
+          <odeIdeviceId>idevice-movglf83-dt3vmdy9v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Creative Commons.</p>
+<p><br /></p>
+<p><a href="http://localhost:51235/Tarea3.2_Ruiz_JoseManuel">Categorías gramaticales</a> © 2026 by <a href="https://example.com" target="_blank" title="" rel="noopener">Mª Carmen Lozano</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em; max-height: 1em; margin-left: .2em;" /><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em; max-height: 1em; margin-left: .2em;" /><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em; max-height: 1em; margin-left: .2em;" /><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em; max-height: 1em; margin-left: .2em;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-movglf83-dt3vmdy9v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Creative Commons.</p>\n<p><br /></p>\n<p><a href=\"http://localhost:51235/Tarea3.2_Ruiz_JoseManuel\">Categorías gramaticales</a> © 2026 by <a href=\"https://example.com\" target=\"_blank\" title=\"\" rel=\"noopener\">Mª Carmen Lozano</a> is licensed under <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src=\"https://mirrors.creativecommons.org/presskit/icons/cc.svg\" alt=\"\" style=\"max-width: 1em; max-height: 1em; margin-left: .2em;\" /><img src=\"https://mirrors.creativecommons.org/presskit/icons/by.svg\" alt=\"\" style=\"max-width: 1em; max-height: 1em; margin-left: .2em;\" /><img src=\"https://mirrors.creativecommons.org/presskit/icons/nc.svg\" alt=\"\" style=\"max-width: 1em; max-height: 1em; margin-left: .2em;\" /><img src=\"https://mirrors.creativecommons.org/presskit/icons/sa.svg\" alt=\"\" style=\"max-width: 1em; max-height: 1em; margin-left: .2em;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+      <odeBlockId>block-1778257026547-dr2r0lkml</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpnvvjom-pjykeeiwh</odePageId>
+          <odeBlockId>block-1778257026547-dr2r0lkml</odeBlockId>
+          <odeIdeviceId>idevice-1778257026544-lmka1c9vp</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Producto final</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">El presente trabajo es un proyecto dirigido a alumnado de 3º ESO, para la materia de Lengua Castellana y Literatura y con una temporalización aproximada de 5 sesiones.
+En este caso vamos a trabajar la parte lingüística de la materia, donde se van a explicar e identificar las diferentes categorías gramaticales, imprescindibles para poder analizar oraciones morfológica y sintácticamente que se verán posteriormente (así como en 4º ESO y en Bachillerato). Podemos definir las categorías gramaticales como el nombre en el que se agrupan todas las palabras de una lengua, distribuidas en 8 clases distintas que se verán a lo largo del desarrollo del proyecto.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">José Manuel Ruiz Martínez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
